@@ -1,8 +1,8 @@
-E.Moura
+# E.Moura
 Empresa de Servicos e Vendas de produtos Hidraulicos e Pneumaticos
 
-Versão 1.0 ** Funcionario ** (Planejamento)
-CRUD de Funcionarios
+# Versão 1.0 ** Funcionario ** (Planejamento)
+## CRUD de Funcionarios
 Requisitos *
 
 Cada Funcionario será responsavel por um Setor (Geral/Financeiro/Estoque...)
